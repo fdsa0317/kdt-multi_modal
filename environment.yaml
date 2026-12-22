@@ -67,6 +67,7 @@ dependencies:
       - tiktoken
       - ultralytics
       - medmnist
+      - easyocr
  
       # -------------------------------------------------------------
       # [Mecab 설치 가이드]
